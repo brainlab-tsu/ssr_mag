@@ -57,12 +57,12 @@ ssr_mag/
 ├── get_data.py
 ├── silent_user_dependent_all_clf.py
 ├── silent_user_dependent_clf_optimization_Ridge.py
-├── silent_user_dependent_sensor_selection.py
+├── silent_user_dependent_sensor_selection_final.py
 ├── silent_user_independent_all_clf.py
 ├── silent_user_independent_cross_subject_CL.py
 ├── silent_user_independent_cross_subject_CL_2.py
 ├── plot_mxg_results.py
-├── main.py
+├── exg_main.py
 ├── exg_data_loader.py
 ├── exg_preprocessing.py
 ├── exg_epoching.py
@@ -96,7 +96,7 @@ ssr_mag/
 
 | File | Purpose |
 |---|---|
-| `main.py` | Batch entry point for the matched ExG-headphone analysis. |
+| `exg_main.py` | Batch entry point for the matched ExG-headphone analysis. |
 | `exg_data_loader.py` | Loads the 16-channel LabRecorder XDF stream and event markers. |
 | `exg_preprocessing.py` | Applies ExG filtering, optional referencing, and resampling. |
 | `exg_epoching.py` | Creates silent-command epochs from event timestamps. |
@@ -115,7 +115,7 @@ a terminal:
 conda create -n ssr_mag python=3.11 -y
 conda activate ssr_mag
 python -m pip install --upgrade pip
-python -m pip install numpy scipy pandas matplotlib seaborn scikit-learn==1.8.0 joblib threadpoolctl tqdm pyxdf
+python -m pip install -r requirements.txt
 ```
 
 The conventional OPM and matched ExG pipelines do not require PyTorch. Install
@@ -306,21 +306,15 @@ adaptation.
 Run the fixed matched model and the secondary sensitivity analysis:
 
 ```bash
-python main.py \
+python exg_main.py \
   --data-dir data/commands \
   --metadata-dir data/commands/Metadata \
   --results-dir derivatives/exg_results
 ```
 
 On Windows Command Prompt, enter the command on one line. In Spyder, edit the
-configuration block near the top of `main.py`, set the working directory to the
+configuration block near the top of `exg_main.py`, set the working directory to the
 repository root, and run the complete file.
-
-Run the ExG tests:
-
-```bash
-python -m unittest test_opm_matched_exg.py
-```
 
 Generate ExG comparison figures and source-data tables:
 
