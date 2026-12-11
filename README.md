@@ -1,4 +1,4 @@
-# ssr_mag
+# Silent Speech Recognition with Wearable Magnetometers
 
 Analysis code for magnetometer-based silent-speech recognition (SSR), including
 OPM headphone and neckband recordings, ambient Aichi neckband recordings, and a
