@@ -1,0 +1,60 @@
+if (Test-Path -LiteralPath .gitignore) { throw '.gitignore already exists.' }
+
+@'
+# Local participant data
+/OPM_data/
+/OPM_data_commands/
+/EXG_data_commands/
+/data/
+/data_details/
+*.xdf
+*.wav
+*.edf
+*.bdf
+
+# Generated results, caches, and model checkpoints
+/derivatives/
+/results/
+/outputs/
+/checkpoints/
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# Python environments and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local configuration and editor files
+.env
+.env.*
+!.env.example
+.spyproject/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+'@ | Set-Content -LiteralPath .gitignore -Encoding ascii
