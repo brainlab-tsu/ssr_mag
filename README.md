@@ -336,36 +336,6 @@ The paper's matched ExG benchmark must be computed from the saved
 `primary_matched` covariance–Ridge result. Figures based on a separately chosen
 `best_overall` model for each participant are exploratory sensitivity analyses.
 
-## Large-file and GitHub policy
-
-Do not commit raw participant recordings or multi-gigabyte cached datasets to
-GitHub. In particular, the following files exceed normal GitHub limits and
-should be distributed through the data archive specified in the manuscript:
-
-- `all_subjects_features_labels.npz` and its ZIP archive;
-- `cross_subject_data50.pkl` and its ZIP archive;
-- raw `.xdf` recordings;
-- raw or epoched participant `.npz` recordings; and
-- trained `.pth` model checkpoints.
-
-Recommended `.gitignore` entries:
-
-```gitignore
-OPM_data/
-data/
-derivatives/all_subjects_features_labels.npz
-derivatives/all_subjects_features_labels.zip
-derivatives/cross_subject_data50.pkl
-derivatives/cross_subject_data50.zip
-results/
-*.pth
-__pycache__/
-*.py[cod]
-.spyproject/
-```
-
-Compact figure-source files may be committed only if permitted by the study's
-data-sharing and de-identification requirements.
 
 ## Reproducibility notes
 

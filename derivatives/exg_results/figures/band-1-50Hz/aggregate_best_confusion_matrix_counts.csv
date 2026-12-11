@@ -1,0 +1,13 @@
+true_command,Call Mom,Clear Notification,Clear Calendar,Close Camera,Decrease Volume,Increase Volume,Join Meeting,Leave Call,Lock Screen,Mute Microphone,Open Camera,Play Music
+Call Mom,128,9,21,17,27,32,19,19,15,17,35,21
+Clear Notification,17,90,40,18,18,17,35,21,26,42,12,24
+Clear Calendar,10,48,87,28,20,20,18,34,25,25,20,25
+Close Camera,16,17,22,97,25,16,32,21,47,23,19,25
+Decrease Volume,41,25,31,29,69,47,22,28,25,16,12,15
+Increase Volume,48,20,23,21,36,86,17,26,17,27,15,24
+Join Meeting,15,33,19,25,19,22,135,16,21,23,14,18
+Leave Call,26,17,34,25,28,30,20,94,20,28,16,22
+Lock Screen,21,27,16,40,20,15,26,29,121,14,16,15
+Mute Microphone,26,28,18,27,22,24,31,22,13,97,24,28
+Open Camera,49,18,28,21,22,41,23,17,21,28,78,14
+Play Music,16,35,39,25,12,22,26,22,30,28,16,89

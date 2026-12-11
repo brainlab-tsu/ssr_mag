@@ -13,7 +13,6 @@ if (Test-Path -LiteralPath .gitignore) { throw '.gitignore already exists.' }
 *.bdf
 
 # Generated results, caches, and model checkpoints
-/derivatives/
 /results/
 /outputs/
 /checkpoints/

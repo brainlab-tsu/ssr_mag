@@ -1,0 +1,183 @@
+{
+  "analysis": "OPM-matched ExG headphone group summary",
+  "primary": {
+    "feature": "covar",
+    "classifier": "RidgeClassifier",
+    "accuracy": {
+      "n": 9,
+      "mean": 0.1923611111111111,
+      "sd": 0.0832877479485028,
+      "min": 0.08125,
+      "max": 0.3020833333333333
+    }
+  },
+  "secondary_exg_sensitivity": {
+    "covariance_best_classifier": {
+      "selection": "covariance fixed; best classifier per participant",
+      "accuracy": {
+        "n": 9,
+        "mean": 0.23865740740740737,
+        "sd": 0.10812334973407015,
+        "min": 0.09375,
+        "max": 0.35416666666666663
+      }
+    },
+    "ridge_best_feature": {
+      "selection": "Ridge fixed; best feature per participant",
+      "accuracy": {
+        "n": 9,
+        "mean": 0.24513888888888888,
+        "sd": 0.10803243468720143,
+        "min": 0.09583333333333333,
+        "max": 0.36666666666666664
+      }
+    },
+    "best_feature_classifier": {
+      "selection": "best feature and classifier per participant",
+      "accuracy": {
+        "n": 9,
+        "mean": 0.2710648148148148,
+        "sd": 0.11219791833223297,
+        "min": 0.11666666666666667,
+        "max": 0.39999999999999997
+      }
+    }
+  },
+  "participants": [
+    {
+      "recording": "sub-P001_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.20416666666666666,
+      "primary_balanced_accuracy": 0.20416666666666666,
+      "primary_macro_f1": 0.1922655350504615,
+      "covariance_best_classifier": "ExtraTreesClassifier",
+      "covariance_best_accuracy": 0.22916666666666666,
+      "ridge_best_feature": "envelope_hjorth",
+      "ridge_best_feature_accuracy": 0.26041666666666663,
+      "optimized_feature": "envelope_hjorth",
+      "optimized_classifier": "LogisticRegressionCV",
+      "optimized_accuracy": 0.27708333333333335
+    },
+    {
+      "recording": "sub-P002_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.3020833333333333,
+      "primary_balanced_accuracy": 0.30208333333333337,
+      "primary_macro_f1": 0.28923180407555404,
+      "covariance_best_classifier": "HistGradientBoostingClassifier",
+      "covariance_best_accuracy": 0.3458333333333333,
+      "ridge_best_feature": "envelope_hjorth",
+      "ridge_best_feature_accuracy": 0.36666666666666664,
+      "optimized_feature": "envelope_hjorth",
+      "optimized_classifier": "LinearDiscriminantAnalysis",
+      "optimized_accuracy": 0.39999999999999997
+    },
+    {
+      "recording": "sub-P003_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.14375,
+      "primary_balanced_accuracy": 0.14375,
+      "primary_macro_f1": 0.13229475623777096,
+      "covariance_best_classifier": "LogisticRegressionCV",
+      "covariance_best_accuracy": 0.175,
+      "ridge_best_feature": "mav",
+      "ridge_best_feature_accuracy": 0.2375,
+      "optimized_feature": "wamp",
+      "optimized_classifier": "RandomForestClassifier",
+      "optimized_accuracy": 0.25625
+    },
+    {
+      "recording": "sub-P004_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.275,
+      "primary_balanced_accuracy": 0.275,
+      "primary_macro_f1": 0.25345895424020426,
+      "covariance_best_classifier": "RandomForestClassifier",
+      "covariance_best_accuracy": 0.35,
+      "ridge_best_feature": "bandpower",
+      "ridge_best_feature_accuracy": 0.34375,
+      "optimized_feature": "bandpower",
+      "optimized_classifier": "LogisticRegressionCV",
+      "optimized_accuracy": 0.3666666666666667
+    },
+    {
+      "recording": "sub-P005_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.10625000000000001,
+      "primary_balanced_accuracy": 0.10625,
+      "primary_macro_f1": 0.09891590741774564,
+      "covariance_best_classifier": "MLPClassifier",
+      "covariance_best_accuracy": 0.13125,
+      "ridge_best_feature": "spectral_entropy",
+      "ridge_best_feature_accuracy": 0.10625000000000001,
+      "optimized_feature": "covar",
+      "optimized_classifier": "MLPClassifier",
+      "optimized_accuracy": 0.13125
+    },
+    {
+      "recording": "sub-P006_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.25625,
+      "primary_balanced_accuracy": 0.25625000000000003,
+      "primary_macro_f1": 0.24276105838605838,
+      "covariance_best_classifier": "RandomForestClassifier",
+      "covariance_best_accuracy": 0.35416666666666663,
+      "ridge_best_feature": "logvar",
+      "ridge_best_feature_accuracy": 0.3145833333333333,
+      "optimized_feature": "covar",
+      "optimized_classifier": "RandomForestClassifier",
+      "optimized_accuracy": 0.35416666666666663
+    },
+    {
+      "recording": "sub-P009_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.2520833333333333,
+      "primary_balanced_accuracy": 0.2520833333333334,
+      "primary_macro_f1": 0.23586902102527102,
+      "covariance_best_classifier": "LinearDiscriminantAnalysis",
+      "covariance_best_accuracy": 0.3333333333333333,
+      "ridge_best_feature": "envelope_hjorth",
+      "ridge_best_feature_accuracy": 0.3458333333333333,
+      "optimized_feature": "logvar",
+      "optimized_classifier": "LogisticRegressionCV",
+      "optimized_accuracy": 0.37916666666666665
+    },
+    {
+      "recording": "sub-P010_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.08125,
+      "primary_balanced_accuracy": 0.08125,
+      "primary_macro_f1": 0.07190427015794663,
+      "covariance_best_classifier": "RandomForestClassifier",
+      "covariance_best_accuracy": 0.09375,
+      "ridge_best_feature": "log_cov",
+      "ridge_best_feature_accuracy": 0.09583333333333333,
+      "optimized_feature": "wamp",
+      "optimized_classifier": "CalibratedClassifierCV",
+      "optimized_accuracy": 0.11666666666666667
+    },
+    {
+      "recording": "sub-P011_ses-S001_task-silent_run-001_headphone.xdf",
+      "primary_feature": "covar",
+      "primary_classifier": "RidgeClassifier",
+      "primary_accuracy": 0.11041666666666666,
+      "primary_balanced_accuracy": 0.11041666666666666,
+      "primary_macro_f1": 0.1021901301313066,
+      "covariance_best_classifier": "GradientBoostingClassifier",
+      "covariance_best_accuracy": 0.13541666666666669,
+      "ridge_best_feature": "spectral_entropy",
+      "ridge_best_feature_accuracy": 0.13541666666666666,
+      "optimized_feature": "spectral_entropy",
+      "optimized_classifier": "SVC",
+      "optimized_accuracy": 0.15833333333333333
+    }
+  ]
+}
