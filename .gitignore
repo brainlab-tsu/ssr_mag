@@ -16,9 +16,7 @@ if (Test-Path -LiteralPath .gitignore) { throw '.gitignore already exists.' }
 /results/
 /outputs/
 /checkpoints/
-*.npz
 *.npy
-*.pkl
 *.pickle
 *.pt
 *.pth
